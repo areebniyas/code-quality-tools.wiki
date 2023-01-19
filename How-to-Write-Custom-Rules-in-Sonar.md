@@ -84,6 +84,7 @@ We do this so that, when writing our test cases, the import will get detected by
 ***
 
 Then as mentioned above, we will have to create 3 files:
+
 **Test file**
 Let’s create this in the ‘src/test/files' folder and call it ClassLevelVariablesInServicesCheck.java 
 
